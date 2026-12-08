@@ -1,9 +1,9 @@
 cask "qutty" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.8.32"
-  sha256 arm:   "6cfa08ae57426db326059cce5075543e1a0fdd3d2d80c6c1a83fffda7f549224",
-         intel: "eeea73bf28d05fcc8c97ddfafe981e4df7900350b2ca5682e3f737d671de84f9"
+  version "0.8.34"
+  sha256 arm:   "d04ee95ac1876645b29ef631f60aa7298f97acf68e6bc45259b1bf1b86d17c6c",
+         intel: "7b073aed3c388ff41764581d69b55dc40b9f857d505979ea2cb1ea3632fb520d"
 
   url "https://github.com/Brainwires/qutty/releases/download/v#{version}/Qutty-#{version}-#{arch}.dmg"
   name "Qutty"
